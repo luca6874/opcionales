@@ -76,3 +76,23 @@ p {
   transform: scale(1.1);
 }
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+
+    background: linear-gradient(
+        90deg,
+        #0000ff 0%,
+        #00ffff 100%
+    );
+}
