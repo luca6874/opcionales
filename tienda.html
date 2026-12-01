@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="styles/tienda.css">
+
+    <title>Tiendita</title>
+</head>
+<body>
+
+    <header>
+        <h1>Mi tiendita</h1>
+        <p>Agrega tus productos favoritos</p>
+    </header>
+
+    <main>
+
+        <form id="formulario-producto">
+
+            <fieldset>
+                <legend>Nuevo producto</legend>
+
+                <input
+                    type="text"
+                    id="nombre-producto"
+                    placeholder="Nombre del producto"
+                    required
+                >
+
+                <input
+                    type="url"
+                    id="imagen-producto"
+                    placeholder="URL de la imagen"
+                    required
+                >
+
+                <button type="submit">Añadir producto</button>
+
+            </fieldset>
+
+        </form>
+
+        <section>
+            <h2>Productos disponibles</h2>
+
+            <ul id="lista-productos">
+                
+            </ul>
+        </section>
+
+    </main>
+
+    <script src="js/tienda.js"></script>
+
+</body>
+</html>
