@@ -221,3 +221,45 @@ section h2 {
     }
 
 }
+
+
+.menu-navegacion {
+    width: 100%;
+    background-color: #263b5a;
+}
+
+.menu-navegacion ul {
+    display: flex;
+
+    justify-content: space-evenly;
+    align-items: center;
+
+    list-style: none;
+
+    padding: 15px;
+    margin: 0;
+}
+
+.menu-navegacion li {
+    text-align: center;
+}
+
+.menu-navegacion a {
+    display: block;
+
+    color: white;
+    text-decoration: none;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    padding: 10px 20px;
+
+    transition: background-color 0.2s ease;
+}
+
+.menu-navegacion a:hover {
+    background-color: #3978c5;
+    border-radius: 6px;
+}
+
