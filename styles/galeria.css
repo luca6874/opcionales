@@ -1,15 +1,16 @@
-#imagenes{
+#imagenes {
     display: grid;
-    grid-template-columns: repeat(2,2fr);
-    gap: 5px;
-    
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
 }
 
-#imagenes img:hover{
-    width: 210px;
-    height: 210px;
+#imagenes img {
+    transition: transform 0.2s ease;
 }
 
+#imagenes img:hover {
+    transform: scale(1.05);
+}
 
 .menu-navegacion {
     width: 100%;
