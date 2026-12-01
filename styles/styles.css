@@ -64,3 +64,15 @@ p {
     border-radius: 6px;
 }
 
+.mi-boton {
+  background-color: rgb(95, 95, 214);
+  transform: scale(1); 
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.mi-boton:hover {
+  background-color: rgb(90, 17, 226);
+  color: aliceblue;
+  transform: scale(1.1);
+}
+
